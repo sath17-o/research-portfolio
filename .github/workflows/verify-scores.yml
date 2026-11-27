@@ -1,0 +1,18 @@
+name: Verify detector scores
+on:
+  push:
+    paths:
+      - 'paper/**'
+      - 'external_auc.csv'
+      - 'seeds.csv'
+      - '.github/workflows/verify-scores.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recompute and compare ROC-AUC
+        run: python3 paper/recompute_auc.py
