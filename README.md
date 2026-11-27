@@ -9,7 +9,7 @@ First author · Accepted for oral presentation at ICMSS 2026
 
 With expected corruption exposure held constant, uniform augmentation outperformed a strong-to-light schedule in eight of nine corrupted test conditions. Detection on Stable Diffusion v1.5 faces remained near chance.
 
-[Seed-level results](seeds.csv) · [Run the score-level analysis in Colab](https://colab.research.google.com/github/sath17-o/research-portfolio/blob/main/paper/score_replay.ipynb) · [Figure 2 data and code](faces.md#uncertainty-by-test-condition)
+[Reproduce the result in Colab](https://colab.research.google.com/github/sath17-o/research-portfolio/blob/main/paper/score_replay.ipynb) · [Figure 2 and source data](faces.md#uncertainty-by-test-condition)
 
 ## Research and software
 
