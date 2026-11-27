@@ -18,3 +18,9 @@ Mean ROC-AUC across Gaussian noise, JPEG compression, and motion blur. Each cond
 [External results](external_auc.csv) · [Seed-level results](seeds.csv)
 
 `python replay.py` recomputes the comparison from the committed tables using the Python standard library.
+
+## Uncertainty by test condition
+
+[Figure 2 data](paper/figure2_data.csv) give the uniform-minus-scheduled ROC-AUC difference and conditional paired-image bootstrap 95% interval for each of 12 generator–condition pairs. For StyleGAN2 with motion blur, the difference was +0.0899 (95% interval +0.0830 to +0.0971). For StyleGAN3-T with JPEG compression, it was −0.0066 (−0.0128 to −0.0006). The intervals quantify image-sampling uncertainty conditional on the trained models.
+
+With NumPy and Matplotlib installed, run `python paper/generate_figure2.py` from the repository root to render the archived estimates as PNG and PDF. [Plotting code](paper/generate_figure2.py)
