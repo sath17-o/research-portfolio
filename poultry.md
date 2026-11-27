@@ -1,9 +1,9 @@
-# Poultry infrared spectroscopy
+# CS/Non-CS classification from infrared spectra
 
-Independent ML consultancy · College of Veterinary and Animal Sciences, Mannuthy
+Independent machine learning consultancy · College of Veterinary and Animal Sciences, Mannuthy
 
-Built a Python classification workflow and Windows application for ATR-FTIR spectra. The audit covered 7,422 scans. On a November acquisition, V9 classified all 50 cold-slaughtered scans correctly and misclassified all 40 scientifically slaughtered scans. These 90 measurements came from 15 nominal biological groups.
+A Python workflow and Windows application classified poultry samples from ATR-FTIR spectra. The audit covered 7,422 scans. On a November acquisition spanning 15 nominal biological groups, model V9 assigned all 90 scans to the cold-slaughtered class. This classified all 50 cold-slaughtered scans correctly and missed all 40 scientifically slaughtered scans.
 
-Compared five classifiers across 30 historical source pairs. The three-class Ridge reference had median balanced accuracy of 0.6818 and worst-pair balanced accuracy of 0.5891. Historical sources each contained one class, limiting inference about performance on future acquisitions.
+A retrospective comparison evaluated five classifiers across 30 historical source pairs. The three-class ridge reference achieved a median balanced accuracy of 0.6818 and a worst-pair value of 0.5891. Each historical source contained a single class, limiting conclusions about generalization to a new acquisition.
 
-[Five-model comparison](source_stress_test.csv). The table summarizes retrospective stress tests. The unit is a source pair.
+[Source-pair comparison](source_stress_test.csv)
