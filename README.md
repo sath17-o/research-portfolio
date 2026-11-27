@@ -1,20 +1,24 @@
 # Sath Sree Hari K
 
-Computer Science and Engineering undergraduate at Vidya Academy of Science and Technology, graduating in 2027.
+B.Tech. in Computer Science and Engineering · Vidya Academy of Science and Technology · Expected 2027
 
-[MRI lesion segmentation](graphms.md) · [Accepted paper and results](faces.md)
+## Conference paper
 
-## Selected research
+**[Separating Corruption Exposure from Augmentation Scheduling in Synthetic-Face Detection](faces.md)**  
+First author · Accepted for oral presentation at ICMSS 2026
 
-**[Synthetic-face detection](faces.md)** · First author, accepted for oral presentation at ICMSS 2026. An exposure-matched comparison across three generators and three training seeds. The result tables and a Python replay are included.
+With expected corruption exposure held constant, uniform augmentation outperformed a strong-to-light schedule in eight of nine corrupted test conditions. Detection on Stable Diffusion v1.5 faces remained near chance.
 
-**[GraphMS-Net](https://github.com/sath17-o/GraphMS-Net)** · Faculty-guided work on MRI lesion segmentation. The public repository includes the inference pipeline, a worked example, and a five-fold evaluation on 93 development cases.
+[Seed-level results](seeds.csv) · [Reproduce the comparison](replay.py)
 
-| Project | What you can inspect |
+## Research and software
+
+| Project | Study |
 | --- | --- |
-| [Poultry infrared spectroscopy](poultry.md) | Five classifiers under cross-source stress testing |
-| [CRCSV](crcsv.md) | Sensor-level fault localization and uncertainty by fault family |
-| [BROBAR-I](brobar.md) | Four-view coverage measurements for eight head-and-hair deformations |
-| [IMMUNE](immune.md) | Controlled trials where a tool response leaves database state uncertain |
-| [QML-SleepNet](qml.md) | Quantum-inclusive and classical models on PhysioNet Apnea-ECG |
-| [Shravya](shravya.md) | Teacher approval workflow, team contributions and implementation evidence |
+| [GraphMS-Net](graphms.md) | Multiple sclerosis lesion segmentation from multimodal MRI. Five-fold development evaluation on 93 scans from 53 patients. |
+| [CS/Non-CS spectral classification](poultry.md) | Poultry classification from infrared spectra. Five classifiers evaluated across 30 historical source pairs. |
+| [CRCSV](crcsv.md) | Fault detection and localization in a 96-sensor electronic nose. |
+| [BROBAR-I](brobar.md) | Visibility of head and hair deformations under four orthographic views. |
+| [IMMUNE](immune.md) | Verification of database writes when a tool response is lost. |
+| [QML-SleepNet](qml.md) | Classical and quantum-inclusive models for minute-level apnea classification from ECG. |
+| [Shravya](shravya.md) | Teacher-reviewed Malayalam speech transcription for classroom revision. |
