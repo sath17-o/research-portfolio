@@ -2,8 +2,8 @@
 
 Independent final-year systems research
 
-A database write can commit even when its HTTP response is lost. The PostgreSQL test harness records the resulting database state independently of the response available to the controller.
+A database can save a change even if the tool that requested it never receives a reply. IMMUNE checks PostgreSQL directly to establish what happened.
 
-Phase 8B comprised 200 controlled trials across ten scenarios. The test design included 80 instances of response loss after commit. A separate deterministic benchmark examines how the available interface affects recovery decisions. Performance with an agent in the loop remains unevaluated.
+The experiment covered ten scenarios in 200 controlled trials. In 80 trials, the test deliberately dropped the response after the database committed the write. A separate benchmark tests how the operations available to a controller affect its recovery decision. Testing with a live agent remains open.
 
 [Trial counts by scenario](trial_counts.json)

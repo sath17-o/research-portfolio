@@ -7,7 +7,7 @@ B.Tech. in Computer Science and Engineering · Vidya Academy of Science and Tech
 **[Separating Corruption Exposure from Augmentation Scheduling in Synthetic-Face Detection](faces.md)**  
 First author · Accepted for oral presentation at ICMSS 2026
 
-With expected corruption exposure held constant, uniform augmentation outperformed a strong-to-light schedule in eight of nine corrupted test conditions. Detection on Stable Diffusion v1.5 faces remained near chance.
+Does a face detector benefit from seeing the strongest image distortions early in training? The study compared two schedules with the same expected exposure to distortion. Uniform augmentation gave higher ROC-AUC in eight of nine tests on distorted images. Detection on Stable Diffusion v1.5 faces remained near chance.
 
 [Reproduce the result in Colab](https://colab.research.google.com/github/sath17-o/research-portfolio/blob/main/paper/score_replay.ipynb) · [Figure 2 and source data](faces.md#uncertainty-by-test-condition)
 
@@ -15,10 +15,10 @@ With expected corruption exposure held constant, uniform augmentation outperform
 
 | Project | Study |
 | --- | --- |
-| [GraphMS-Net](graphms.md) | Multiple sclerosis lesion segmentation from multimodal MRI. [Cohort evaluation notebook](https://github.com/sath17-o/GraphMS-Net/blob/main/notebooks/GraphMS_Segmentation_Evaluation.ipynb) with lesion-level metrics and error maps for the 93-scan development cohort. |
+| [GraphMS-Net](graphms.md) | The [evaluation notebook](https://github.com/sath17-o/GraphMS-Net/blob/main/notebooks/GraphMS_Segmentation_Evaluation.ipynb) measures which lesions the model detected and maps its errors across 93 MRI scans. |
 | [CS/Non-CS spectral classification](poultry.md) | Poultry classification from infrared spectra. Five classifiers evaluated across 30 historical source pairs. |
 | [CRCSV](crcsv.md) | Fault detection and localization in a 96-sensor electronic nose. |
 | [BROBAR-I](brobar.md) | Visibility of head and hair deformations under four orthographic views. |
-| [IMMUNE](immune.md) | Verification of database writes when a tool response is lost. |
+| [IMMUNE](immune.md) | Checks whether a database write took effect when a tool loses the response. |
 | [QML-SleepNet](qml.md) | Classical and quantum-inclusive models for minute-level apnea classification from ECG. |
 | [Shravya](shravya.md) | Teacher-reviewed Malayalam speech transcription for classroom revision. |
