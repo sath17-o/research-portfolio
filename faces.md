@@ -26,3 +26,13 @@ Each score column is independently sorted. Row numbers indicate rank within a co
 [Figure 2 data](paper/figure2_data.csv) give the uniform-minus-scheduled ROC-AUC difference and conditional paired-image bootstrap 95% interval for each of 12 generator–condition pairs. For StyleGAN2 with motion blur, the difference was +0.0899 (95% interval +0.0830 to +0.0971). For StyleGAN3-T with JPEG compression, it was −0.0066 (−0.0128 to −0.0006). The intervals quantify image-sampling uncertainty conditional on the trained models.
 
 With NumPy and Matplotlib installed, run `python paper/generate_figure2.py` from the repository root to render the archived estimates as PNG and PDF. [Plotting code](paper/generate_figure2.py)
+
+## Reference checkpoint
+
+The uniform-augmentation model trained with seed 42 uses an InceptionResNetV2 backbone. Its frozen registry specifies direct RGB resizing to 224 × 224 and division by 255. The two output columns are ordered `fake`, `real`. The original validation set yielded a fake-class decision threshold of 0.4759406745 using Youden’s J. ROC-AUC uses the continuous score before thresholding.
+
+| Artifact | Recorded value |
+| --- | --- |
+| Model identifier | `UA_seed42` |
+| Checkpoint format | Keras archive |
+| SHA-256 of the archived `model.weights.h5` member | `cc8edfe24513e93690f89d55c8e7dcb58a81a02f20870328ceea5abf216e9563` |
