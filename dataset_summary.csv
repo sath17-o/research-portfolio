@@ -1,0 +1,9 @@
+Dataset item,Value
+Dataset,PhysioNet Apnea-ECG
+Total records,70
+Development records,35
+Official x records,35
+Development minute rows,"17,023"
+Official evaluation minute rows,"17,248"
+Primary task,Minute-level Apnea vs Normal
+Secondary task,Record category A / B / C from apnea-minute burden
