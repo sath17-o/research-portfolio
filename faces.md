@@ -15,9 +15,11 @@ Mean ROC-AUC across Gaussian noise, JPEG compression, and motion blur. Each cond
 | StyleGAN3-T | 0.6331 | 0.6416 |
 | Stable Diffusion v1.5 | 0.4462 | 0.5088 |
 
-[External results](external_auc.csv) · [Seed-level results](seeds.csv)
+[Run the score-level analysis in Colab](https://colab.research.google.com/github/sath17-o/research-portfolio/blob/main/paper/score_replay.ipynb) · [Scoring code](paper/recompute_auc.py) · [External results](external_auc.csv) · [Seed-level results](seeds.csv)
 
-`python replay.py` recomputes the comparison from the committed tables using the Python standard library.
+From the repository root, run `python paper/recompute_auc.py` to recompute ROC-AUC from 180,000 archived fake-class probabilities. Each of six trained models scored 2,500 faces from each of four source banks under three corruptions. The same real-face bank serves all three generator comparisons within each model and corruption. The calculation gives ties half credit and checks its results against the archived condition and seed tables.
+
+Each score column is independently sorted. Row numbers indicate rank within a column and cannot be used to pair images across models. The package supports score-level evaluation. Inference on new images requires the original checkpoints.
 
 ## Uncertainty by test condition
 
