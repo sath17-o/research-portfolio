@@ -2,7 +2,7 @@
 
 Faculty-guided research contribution
 
-The comparison used the PhysioNet Apnea-ECG dataset, with 35 development records and 35 official evaluation records, with 17,248 evaluation minutes.
+The study used 35 PhysioNet Apnea-ECG records for development. The official evaluation set comprised 35 records and 17,248 scored minutes.
 
 The classical benchmark achieved AUROC 0.9697 and the final QML-inclusive system achieved 0.9675.
 
