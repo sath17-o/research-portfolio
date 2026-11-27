@@ -1,9 +1,9 @@
-# BROBAR-I · Four-view head and hair geometry
+# BROBAR-I · Sparse-view head and hair geometry
 
-Ongoing 3D vision research
+Ongoing research in 3D vision
 
-Can two different head-and-hair configurations be certified as indistinguishable under four orthographic views? Phase 38 evaluated eight deformation candidates across two hairstyles.
+Eight candidate deformations across two hairstyles were tested for geometric changes hidden from four orthographic views. In Phase 38, none of the 32 candidate–view pairs met the coverage criterion. The test therefore stopped before rendering or collision analysis.
 
-Across 32 candidate–view pairs, zero satisfied the predefined coverage rule. Each candidate therefore failed the four-view screen. This leaves visibility inconclusive. The rendering and collision stages were never reached.
+A follow-up local-depth test in Phase 39 evaluated the same eight candidates. None of the 32 view checks passed. Whether any candidate deformation is undetectable from all four views remains unresolved.
 
-[Per-view geometric measurements](visibility.csv). A follow-up local-depth test (Phase 39) completed all eight candidate replays. None passed in any of the 32 view checks. Both tests leave visibility inconclusive.
+[Phase 38 per-view measurements](visibility.csv)
