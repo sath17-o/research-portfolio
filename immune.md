@@ -2,8 +2,8 @@
 
 Independent final-year systems research
 
-When a write response is lost, did the database change? Built an HTTP/PostgreSQL harness and checked external effects independently of controller observations.
+A database write can commit even when its HTTP response is lost. The PostgreSQL test harness records the resulting database state independently of the response available to the controller.
 
-The Phase 8B agreement summary records 200 controlled trials across ten scenarios, including 80 instances of response loss after commit. That count describes the fixture design. It is not a production failure rate.
+Phase 8B comprised 200 controlled trials across ten scenarios. The test design included 80 instances of response loss after commit. A separate deterministic benchmark examines how the available interface affects recovery decisions. Performance with an agent in the loop remains unevaluated.
 
-[Trial counts](trial_counts.json). A separate deterministic benchmark examines recovery decisions under different interface capabilities. Agent-in-the-loop performance remains open.
+[Trial counts by scenario](trial_counts.json)
