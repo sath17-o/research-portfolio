@@ -9,6 +9,14 @@ First author · Accepted for oral presentation at ICMSS 2026
 
 Does a face detector benefit from seeing the strongest image distortions early in training? The study compared two schedules with the same expected exposure to distortion. Uniform augmentation gave higher ROC-AUC in eight of nine tests on distorted images. Detection on Stable Diffusion v1.5 faces remained near chance.
 
+| Generator | Strong-to-light ROC-AUC | Uniform ROC-AUC |
+| --- | ---: | ---: |
+| StyleGAN2 | 0.8426 | 0.8868 |
+| StyleGAN3-T | 0.6331 | 0.6416 |
+| Stable Diffusion v1.5 | 0.4462 | 0.5088 |
+
+Values are means across three distortion conditions and three training seeds.
+
 [Reproduce the result in Colab](https://colab.research.google.com/github/sath17-o/research-portfolio/blob/main/paper/score_replay.ipynb) · [Figure 2 and source data](faces.md#uncertainty-by-test-condition)
 
 ## Research and software

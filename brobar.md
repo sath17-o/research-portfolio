@@ -2,6 +2,10 @@
 
 Can two head and hair configurations agree in frontal views yet differ at the rear? BROBAR-I tests candidate deformations against two constraints: what the cameras can observe and whether the moving strands intersect under the assumed contact model.
 
+## Joint reconstruction prototype
+
+A four-view RGB prototype estimates scalp geometry and hair guides together. A local end-to-end run compared six methods with one seed and four scenes per test split. On the joint holdout, mean hair-guide point error was 0.134 scalp diagonals for the learned transport model and 0.078 for the training-set mean. This small run verifies that training and evaluation execute. The planned multi-seed comparison requires a larger experiment.
+
 ## Deformation and contact
 
 In Phase 43, neither of the two tested trajectories changed the recorded frontal depth, first-hit identity or hit status on any of 512 sampled frontal rays. Both changed rear depth. Both also introduced a collision between a previously separated pair of hair segments under the uniform-radius capsule model.
