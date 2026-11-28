@@ -1,11 +1,23 @@
 # BROBAR-I · Sparse-view head and hair geometry
 
-Ongoing research in 3D vision
+Can two head and hair configurations agree in frontal views yet differ at the rear? BROBAR-I tests candidate deformations against two constraints: what the cameras can observe and whether the moving strands intersect under the assumed contact model.
 
-Can a change in 3D head or hair shape stay hidden in all four camera views? The study tested eight deformations across two hairstyles using orthographic projections. In Phase 38, none of the 32 candidate–view pairs met the coverage criterion. The test therefore stopped before rendering or collision analysis.
+## Deformation and contact
 
-A follow-up local-depth test in Phase 39 evaluated the same eight candidates. None of the 32 view checks passed. Whether any candidate deformation is undetectable from all four views remains unresolved.
+In Phase 43, neither of the two tested trajectories changed the recorded frontal depth, first-hit identity or hit status on any of 512 sampled frontal rays. Both changed rear depth. Both also introduced a collision between a previously separated pair of hair segments under the uniform-radius capsule model.
 
-[Phase 38 per-view measurements](visibility.csv)
+| Measurement | Original trajectory | Corrected trajectory |
+| --- | ---: | ---: |
+| Scalp displacement, as a percentage of the scalp diagonal | 0.527% | 0.247% |
+| Frontal rays with a recorded change | 0 / 512 | 0 / 512 |
+| Rear rays with a depth change | 57 / 128 | 50 / 128 |
 
-A later experiment traced 10,180 rays through two fixed configurations across four views. Every sampled ray hit its first surface at the same recorded depth in both configurations. On 2,273 rays, unchanged hair occluded a target that the head alone would have left exposed. The measurement applies to the sampled rays. Continuous visibility and optical equivalence remain open.
+The corrected trajectory fell below the study’s 0.5% displacement threshold. Contact testing stopped at the first new collision in each trajectory. The counts therefore establish grounds for rejecting both candidates, while leaving the overall collision rate undetermined.
+
+## Viewpoint selection
+
+In a separate experiment with nine procedural hypotheses, the selection rule chose the same rear viewpoint in all 144 trials. A fixed rear view resolved the tested property equally well. This experiment leaves the benefit of adaptive viewpoint selection open.
+
+## Earlier visibility tests
+
+The [Phase 38 measurements](visibility.csv) cover eight deformations across two hairstyles and four orthographic views. None of the 32 candidate–view pairs passed the coverage criterion. A later ray test found 2,273 sampled rays on which unchanged hair hid a target that the head alone would have left exposed.

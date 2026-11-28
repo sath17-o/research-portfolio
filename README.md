@@ -13,12 +13,10 @@ Does a face detector benefit from seeing the strongest image distortions early i
 
 ## Research and software
 
-| Project | Study |
-| --- | --- |
-| [GraphMS-Net](graphms.md) | The [evaluation notebook](https://github.com/sath17-o/GraphMS-Net/blob/main/notebooks/GraphMS_Segmentation_Evaluation.ipynb) measures which lesions the model detected and maps its errors across 93 MRI scans. |
-| [CS/Non-CS spectral classification](https://github.com/sath17-o/poultry-ftir-evaluation) | V9 missed all 40 scientifically slaughtered scans in a new acquisition. The V10 evaluation traces how those specimens entered development. |
-| [CRCSV](https://github.com/sath17-o/CRCSV) | Fault detection and localization in a 96-sensor electronic nose. |
-| [BROBAR-I](brobar.md) | Visibility of head and hair deformations under four orthographic views. |
-| [IMMUNE](https://github.com/sath17-o/IMMUNE) | Checks whether a database write took effect when a tool loses the response. |
-| [QML-SleepNet](qml.md) | Classical and quantum-inclusive models for minute-level apnea classification from ECG. |
-| [Shravya](shravya.md) | Teacher-reviewed Malayalam speech transcription for classroom revision. |
+- **[GraphMS-Net](graphms.md)** · Lesion-level evaluation and MRI error maps across 93 scans from 53 patients.
+- **[Poultry spectroscopy](https://github.com/sath17-o/poultry-ftir-evaluation)** · A new acquisition exposed a failure in V9. The V10 study tracks how the same specimens entered model development.
+- **[CRCSV](https://github.com/sath17-o/CRCSV)** · Fault detection and localization in a 96-sensor electronic nose. Low-severity intermittent dropout was the hardest condition to detect.
+- **[BROBAR-I](brobar.md)** · Two head and hair deformations preserved the sampled frontal observations. Both failed the strand-contact test.
+- **[IMMUNE](https://github.com/sath17-o/IMMUNE)** · Database recovery after a lost tool response, with a separate executable experiment on recovery under deadlines.
+- **[QML-SleepNet](qml.md)** · Evaluation software for a classical ECG model and a quantum-inclusive model across 17,248 scored minutes.
+- **[Shravya](shravya.md)** · A teacher reviews Malayalam lesson transcripts before students receive revision materials. Team jaiRAM, INCLUCODE 2026 finalist.
